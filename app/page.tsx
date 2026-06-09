@@ -56,7 +56,7 @@ export default function HomePage() {
   const shareUrl = getShareUrl(sharePayload);
 
   return (
-    <div className="flex flex-col h-screen bg-slate-850 text-white overflow-hidden">
+    <div className="flex flex-col h-screen bg-slate-750 text-white overflow-hidden">
       {/* Minimal Header */}
       <header className="flex items-center justify-between px-4 py-2 bg-slate-900 border-b border-slate-800 shrink-0">
         <div className="flex items-center gap-3">
